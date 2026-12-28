@@ -1,4 +1,4 @@
-# Wellness and spiritual retreats
+# Wellness retreats and spiritual holidays in India
 
 ## What do you want an ordinary day to feel like?
 
@@ -19,6 +19,23 @@ Check the first and last activity times against your transfers. An evening arriv
 Before choosing, confirm meal arrangements, quiet hours, steps to the room and any restrictions on leaving the property. If a temple visit is essential, include the return journey in the schedule.
 
 [Explore pilgrimage itineraries](https://www.peopleholidays.in/pilgrimage)
+
+## How much time is available on a three-night retreat?
+
+Try fitting the advertised sessions into the hours you will actually be there. This sample timetable assumes a Friday evening arrival and a Monday morning departure.
+
+| Day | Plan | Confirm with the retreat |
+|---|---|---|
+| Friday | Check in and have dinner | Is a late meal available? |
+| Saturday | Join a morning session and keep the afternoon free | Can a companion opt out? |
+| Sunday | Choose a local visit or a second session | Does the outing overlap with a meal or activity? |
+| Monday | Breakfast and return transfer | Can checkout and breakfast fit the pickup time? |
+
+For a quiet stay, ask whether other events are scheduled on your dates. For a spiritual break with elderly parents, check the walk between the room, dining area and any places of worship.
+
+> We have three nights and want one guided session each morning. Can you compare a residential programme with a quiet hotel near the places we want to visit?
+
+[Plan the pace for senior travellers](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md)
 
 ---
 
