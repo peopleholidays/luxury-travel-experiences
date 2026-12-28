@@ -15,6 +15,12 @@ For a family gathering in Goa, Lonavala or Alibaug, sketch a room plan before co
 | Meals | Ask about the cook, groceries and service charges. | Check included meals and charges for children. |
 | Arrival | Confirm parking, key handover and late arrival. | Check room readiness and early check-in costs. |
 
+### Should we stay near the beach or choose a larger villa inland?
+
+Sketch one day from breakfast to dinner. If part of the family wants to return after lunch while others stay at the beach, check whether you need a second pickup. For a reunion centred on shared meals and time by the pool, a larger dining area might matter more.
+
+Our article on [matching your accommodation to your itinerary](https://peopleholidaysmumbai.blogspot.com/2026/06/why-the-right-itinerary-matters-more-than-the-right-hotel.html) explains how location can change the day for the whole group.
+
 ### Work out the cost for the group
 
 If the property accepts 14 overnight guests and the rate includes 12, ask how it prices the extra two. Add any extra guest charges, meals, housekeeping, taxes and fees to the stay total. Track a refundable security deposit separately and confirm when it will be returned.
