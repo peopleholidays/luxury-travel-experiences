@@ -1,12 +1,21 @@
-# luxury-travel-experiences
-Luxury international and domestic travel experiences for Indian and NRI travelers.
-# 💎 Luxury Travel Experiences
+# Luxury Travel Experiences
 
 This repository represents People Holidays’ expertise in luxury travel experiences for Indian travelers and NRIs.
 
 We curate premium holidays featuring luxury hotels, private transfers, exclusive experiences, scenic destinations, and personalized services across domestic and international locations.
 
 ---
+
+## Choosing a stay
+
+Choose a stay by looking at who will share the space and how you want to spend the day.
+
+| Service | What you can do with the guide |
+|---|---|
+| [Luxe stays and private villas](guides/luxe-stays-private-villas.md) | Check sleeping arrangements and the full group price |
+| [Wellness and spiritual retreats](guides/wellness-spiritual-retreats.md) | Choose between a retreat, a scenic break and a pilgrimage |
+
+[Explore Luxe Stays](https://www.peopleholidays.in/services/luxe-stays)
 
 ## 🌍 What This Covers
 
