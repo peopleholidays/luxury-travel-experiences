@@ -18,6 +18,8 @@ Check the first and last activity times against your transfers. An evening arriv
 
 Before choosing, confirm meal arrangements, quiet hours, steps to the room and any restrictions on leaving the property. If a temple visit is essential, include the return journey in the schedule.
 
+If your family wants to attend a particular aarti, use the [family pilgrimage checklist](https://github.com/peopleholidays/customised-pilgrimage-tours-india#planning-a-family-pilgrimage) to plan the journey back. If you mainly want quiet time, compare [short breaks in India](https://github.com/peopleholidays/india-tour-packages-from-mumbai#india-destinations-we-plan) by the number of mornings you can keep free.
+
 [Explore pilgrimage itineraries](https://www.peopleholidays.in/pilgrimage)
 
 ## How much time is available on a three-night retreat?
