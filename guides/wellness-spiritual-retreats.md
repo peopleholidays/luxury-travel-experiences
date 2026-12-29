@@ -37,6 +37,8 @@ For a quiet stay, ask whether other events are scheduled on your dates. For a sp
 
 [Plan the pace for senior travellers](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20wellness%20and%20spiritual%20retreats.%20Could%20you%20suggest%20a%20stay%20and%20share%20a%20sample%20daily%20schedule%3F) · Mention the number of nights and whether you prefer free time or guided sessions.
+
 ---
 
 [Wellness and spiritual journeys](https://www.peopleholidays.in/services/wellness-spiritual) · [Luxe stays and private villas](luxe-stays-private-villas.md)

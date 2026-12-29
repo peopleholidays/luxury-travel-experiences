@@ -45,6 +45,8 @@ Ask about day visitors, meal service, quiet hours and where everyone can sit tog
 
 [Plan a weekend from Mumbai](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/weekend-getaways-from-mumbai.md)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20private%20villas%20and%20resorts.%20Could%20you%20compare%20room%20layouts%20and%20the%20total%20stay%20cost%20for%20my%20group%3F) · Add your dates, preferred area and number of bedrooms.
+
 ---
 
 [Explore villas and private stays](https://www.peopleholidays.in/services/luxe-stays) · [Wellness and spiritual retreats](wellness-spiritual-retreats.md)
