@@ -4,6 +4,20 @@
 
 Ask for three numbers before paying a deposit. How many guests does the quoted rate include, how many may stay overnight, and how many have a proper bed? Check children’s ages against the property’s own rules.
 
+### Which of these villas can take a group of 14?
+
+For a reunion of ten adults and four children, start by counting everyone. Ask how the property counts children before ruling a villa in or out.
+
+| Villa | Bedrooms and maximum guests | Guests covered by the advertised rate | Meals and pool |
+|---|---|---|---|
+| [The Glasshouse Estate, Lonavala](https://www.peopleholidays.in/stays/the-glasshouse-estate-lonavala) | 5 bedrooms, up to 15 guests | Up to 12. Ask for the extra cost for guests 13 and 14. | Breakfast included, chef on request, heated infinity pool |
+| [Awas Beach Villa & Mango Orchard, Alibaug](https://www.peopleholidays.in/stays/awas-beach-villa-alibaug) | 4 bedrooms, up to 12 guests | The listing quotes the whole estate without specifying a guest count for that rate. | Breakfast included, coastal cooking available, pool with submerged seating |
+| [Casa Amor Heritage Estate, Assagao, North Goa](https://www.peopleholidays.in/stays/casa-amor-heritage-estate-goa) | 5 bedrooms, up to 14 guests | The listing quotes the whole estate. Confirm whether the rate covers all 14. | Breakfast included, in-house Goan chef, private courtyard plunge pool |
+
+**For 14 overnight guests**, shortlist Lonavala and Assagao. The Alibaug villa lists a maximum of 12. An extra payment alone cannot establish permission for 14 to stay.
+
+Ask both shortlisted properties for a bed layout, pool access hours and a written total for the same dates. Check whether breakfast covers the extra guests, whether the chef and groceries cost extra, and whether anyone outside your group can use the pool. The linked listings show the latest published terms. Confirm availability and the final amount with the property.
+
 ### Compare a villa with resort rooms
 
 For a family gathering in Goa, Lonavala or Alibaug, sketch a room plan before comparing prices. A ground-floor bedroom may be essential for one couple, while another family may need adjoining rooms.
