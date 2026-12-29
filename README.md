@@ -1,10 +1,6 @@
 # Luxury Travel Experiences
 
-This repository represents People Holidays’ expertise in luxury travel experiences for Indian travelers and NRIs.
-
-We curate premium holidays featuring luxury hotels, private transfers, exclusive experiences, scenic destinations, and personalized services across domestic and international locations.
-
----
+People Holidays helps Indian travellers and NRIs compare private villas, resorts, heritage properties and wellness stays. Start with the people sharing each room and what you want to do together.
 
 ## Choosing a stay
 
@@ -17,30 +13,21 @@ Choose a stay by looking at who will share the space and how you want to spend t
 
 [Explore Luxe Stays](https://www.peopleholidays.in/services/luxe-stays)
 
-## 🌍 What This Covers
+## What should a written quote include?
 
-- Luxury international travel experiences  
-- Premium domestic holidays within India  
-- High-end hotels, resorts, and villas  
-- Private tours, curated experiences, and comfort-focused travel  
-- Honeymoons, family luxury travel, and exclusive group tours  
+For a milestone birthday, honeymoon or team retreat, describe the part of the stay that matters most. Ask the property to confirm it in writing before comparing totals.
 
----
+| Priority | Detail to request |
+|---|---|
+| Privacy | Which areas are reserved for your group, and which are shared with other guests? |
+| Family gathering | How many people can eat together indoors? Are visiting relatives counted separately? |
+| A quiet weekend | Is a celebration or conference scheduled at the property on your dates? |
+| A stay with parents | Can everyone reach the bedroom, bathroom and dining area without steps? |
+| Corporate retreat | Which meeting rooms, equipment and meal breaks are included in the price? |
+| An international holiday | Does the transfer include all arriving flights, and how do extra pickups affect the price? |
 
-## 🎯 Who This Is For
+### A comparison for a group of eight
 
-- Luxury-seeking travelers
-- Indian travelers
-- NRI travelers
-- Couples and families
-- Premium group and corporate travelers
+A four-bedroom villa may offer enough beds but only six seats at the dining table. A resort may have a table for eight but rooms in separate buildings. If sharing meals is the main reason for the trip, ask both properties to show the seating arrangement before deciding.
 
----
-
-## 🧭 Luxury Travel Philosophy
-
-At People Holidays, luxury travel is about comfort, personalization, and meaningful experiences—crafted with attention to detail and seamless execution.
-
----
-
-🔗 Explore luxury holidays at: https://www.peopleholidays.in/
+[Compare wellness and spiritual stays](https://www.peopleholidays.in/services/wellness-spiritual) · [Ask about a stay](https://www.peopleholidays.in/contact-us)
